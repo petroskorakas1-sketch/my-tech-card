@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" role="img" aria-label="Illustration of a computer with code">
+  <defs><linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#16345b"/><stop offset="1" stop-color="#236dc5"/></linearGradient></defs>
+  <circle cx="260" cy="170" r="145" fill="#eaf3ff"/>
+  <rect x="100" y="66" width="320" height="205" rx="18" fill="#142238"/>
+  <rect x="112" y="78" width="296" height="181" rx="10" fill="url(#screen)"/>
+  <circle cx="130" cy="94" r="4" fill="#ff7b72"/><circle cx="145" cy="94" r="4" fill="#ffd166"/><circle cx="160" cy="94" r="4" fill="#57d9a3"/>
+  <path d="M150 133h83M150 157h132M150 181h72M150 205h112" stroke="#bfe4ff" stroke-width="8" stroke-linecap="round" opacity=".9"/>
+  <path d="M260 271v26M218 298h84" stroke="#6b83a3" stroke-width="12" stroke-linecap="round"/>
+  <path d="M365 130l28 28-28 28M385 130l-28 56" fill="none" stroke="#69d4ff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="92" cy="245" r="18" fill="#ffd166"/><circle cx="433" cy="78" r="12" fill="#57d9a3"/>
+</svg>
